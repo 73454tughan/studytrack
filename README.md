@@ -1,7 +1,7 @@
 # StudyTrack — Simple Student Task Manager
 
 **Course:** Semester Project – Team Project IT  
-**Live Application URL:** `https://your-app-name.onrender.com` *(replace after deploying to Render)*  
+**Live Application URL:** `https://studytrack-9t5p.onrender.com` *(replace after deploying to Render)*  
 **GitHub Repository:** `https://github.com/73454tughan/studytrack`
 
 ---
